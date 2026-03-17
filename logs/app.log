@@ -1,0 +1,12 @@
+2026-03-15T15:31:20.714Z Requisicao: GET / - Nome: Carlos - Modo: dev
+2026-03-15T15:44:42.479Z Requisicao: GET / - Nome: Carlos - Modo: dev
+2026-03-15T15:45:53.454Z Requisicao: GET / - Nome: Carlos - Modo: dev
+2026-03-15T15:45:56.287Z Requisicao: GET / - Nome: visitante - Modo: prod
+2026-03-15T15:50:55.499Z Requisicao: GET / - Nome: visitante - Modo: dev
+2026-03-15T15:50:55.533Z Requisicao: GET /favicon.ico - Nome: visitante - Modo: dev
+2026-03-15T15:51:29.883Z Requisicao: GET / - Nome: Maria - Modo: dev
+2026-03-15T15:51:29.904Z Requisicao: GET /favicon.ico - Nome: Maria - Modo: dev
+2026-03-17T02:51:51.459Z Requisicao: GET / - Nome: Carlos - Modo: dev
+2026-03-17T02:51:54.265Z Requisicao: GET / - Nome: visitante - Modo: prod
+2026-03-17T02:55:42.169Z Requisicao: GET / - Nome: visitante - Modo: dev
+2026-03-17T02:56:00.691Z Requisicao: GET / - Nome: maria - Modo: dev
